@@ -2,9 +2,7 @@
 
 A lightweight, zero-code Fabric mod for **Minecraft 1.21 – 1.21.1** that adds balanced, logical Crafting Table recipes for traditionally uncraftable Vanilla items. Originally created for the **Perfect Vanilla** modpack.
 
-- **Modrinth:** ADD LINK HERE
-- **GitHub:** ADD LINK HERE
-
+- **Modrinth:** PENDING
 ## Added Recipes
 
 | Item | Ingredients |
