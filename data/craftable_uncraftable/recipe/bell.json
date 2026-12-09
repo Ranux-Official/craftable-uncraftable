@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "SGS",
+    "S S"
+  ],
+  "key": {
+    "#": { "item": "minecraft:stick" },
+    "S": { "item": "minecraft:stone" },
+    "G": { "item": "minecraft:gold_block" }
+  },
+  "result": {
+    "id": "minecraft:bell",
+    "count": 1
+  }
+}

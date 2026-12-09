@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "craftable_uncraftable",
+  "version": "1.0.0",
+  "name": "Craftable Uncraftable",
+  "description": "Adds logical crafting recipes for uncraftable Vanilla items. Built for the Perfect Vanilla modpack.",
+  "authors": [
+    "Ranux / Ranux-Official"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Ranux-Official/craftable-uncraftable",
+    "sources": "https://github.com/Ranux-Official/craftable-uncraftable",
+    "issues": "https://github.com/Ranux-Official/craftable-uncraftable/issues"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21 <1.21.2",
+    "fabric-api": "*"
+  }
+}

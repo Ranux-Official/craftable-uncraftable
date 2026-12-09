@@ -1,0 +1,13 @@
+# Build outputs go to GitHub Releases, not Git history
+*.jar
+*.zip
+/release/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.directory
+.vscode/
+.idea/
+*.swp
+*~
